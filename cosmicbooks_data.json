@@ -1,0 +1,443 @@
+{
+  "store_info": {
+    "name": "CosmicBooks",
+    "country": "Sri Lanka",
+    "contact": {
+      "email": "support@cosmicbooks.lk",
+      "phone": "+94 11 234 5678",
+      "hours": "9 AM – 6 PM"
+    }
+  },
+  "policies": {
+    "return_window": "7 days for unused books with original packaging",
+    "free_shipping_threshold": 3000,
+    "delivery_time": {
+      "colombo": "2–3 days",
+      "other_areas": "4–7 days"
+    },
+    "cod_charge": 250
+  },
+  "categories": [
+    {
+      "name": "Self-Help & Personal Development",
+      "books": [
+        {
+          "id": 1,
+          "title": "Atomic Habits",
+          "author": "James Clear",
+          "price": 2500.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 2,
+          "title": "The Psychology of Money",
+          "author": "Morgan Housel",
+          "price": 2850.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 3,
+          "title": "Ikigai",
+          "author": "Héctor García & Francesc Miralles",
+          "price": 2600.00,
+          "stock": "Low Stock"
+        },
+        {
+          "id": 4,
+          "title": "The 7 Habits of Highly Effective People",
+          "author": "Stephen Covey",
+          "price": 3200.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 5,
+          "title": "Think and Grow Rich",
+          "author": "Napoleon Hill",
+          "price": 1800.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 6,
+          "title": "How to Win Friends and Influence People",
+          "author": "Dale Carnegie",
+          "price": 2100.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 7,
+          "title": "The Power of Now",
+          "author": "Eckhart Tolle",
+          "price": 2400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 8,
+          "title": "Man's Search for Meaning",
+          "author": "Viktor Frankl",
+          "price": 1950.00,
+          "stock": "Low Stock"
+        }
+      ]
+    },
+    {
+      "name": "Fiction",
+      "books": [
+        {
+          "id": 9,
+          "title": "The Alchemist",
+          "author": "Paulo Coelho",
+          "price": 1850.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 10,
+          "title": "1984",
+          "author": "George Orwell",
+          "price": 1600.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 11,
+          "title": "To Kill a Mockingbird",
+          "author": "Harper Lee",
+          "price": 2200.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 12,
+          "title": "The Great Gatsby",
+          "author": "F. Scott Fitzgerald",
+          "price": 1500.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 13,
+          "title": "Pride and Prejudice",
+          "author": "Jane Austen",
+          "price": 1750.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 14,
+          "title": "The Kite Runner",
+          "author": "Khaled Hosseini",
+          "price": 2400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 15,
+          "title": "Life of Pi",
+          "author": "Yann Martel",
+          "price": 2100.00,
+          "stock": "Low Stock"
+        },
+        {
+          "id": 16,
+          "title": "The Book Thief",
+          "author": "Markus Zusak",
+          "price": 2600.00,
+          "stock": "In Stock"
+        }
+      ]
+    },
+    {
+      "name": "Sri Lankan Authors",
+      "books": [
+        {
+          "id": 17,
+          "title": "Cinnamon Gardens",
+          "author": "Shyam Selvadurai",
+          "price": 2300.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 18,
+          "title": "Reef",
+          "author": "Romesh Gunesekera",
+          "price": 2100.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 19,
+          "title": "The Seven Moons of Maali Almeida",
+          "author": "Shehan Karunatilaka",
+          "price": 3400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 20,
+          "title": "Running in the Family",
+          "author": "Michael Ondaatje",
+          "price": 2500.00,
+          "stock": "Low Stock"
+        }
+      ]
+    },
+    {
+      "name": "Business & Economics",
+      "books": [
+        {
+          "id": 21,
+          "title": "Rich Dad Poor Dad",
+          "author": "Robert Kiyosaki",
+          "price": 2700.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 22,
+          "title": "Zero to One",
+          "author": "Peter Thiel",
+          "price": 2950.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 23,
+          "title": "The Lean Startup",
+          "author": "Eric Ries",
+          "price": 3100.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 24,
+          "title": "Good to Great",
+          "author": "Jim Collins",
+          "price": 3400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 25,
+          "title": "The Intelligent Investor",
+          "author": "Benjamin Graham",
+          "price": 3800.00,
+          "stock": "Low Stock"
+        }
+      ]
+    },
+    {
+      "name": "Programming & Technology",
+      "books": [
+        {
+          "id": 26,
+          "title": "Python Crash Course 3rd Edition",
+          "author": "Eric Matthes",
+          "price": 4200.00,
+          "stock": "Out of Stock"
+        },
+        {
+          "id": 27,
+          "title": "Clean Code",
+          "author": "Robert Martin",
+          "price": 4500.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 28,
+          "title": "The Pragmatic Programmer",
+          "author": "Hunt & Thomas",
+          "price": 4800.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 29,
+          "title": "JavaScript: The Good Parts",
+          "author": "Douglas Crockford",
+          "price": 3200.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 30,
+          "title": "Introduction to Algorithms",
+          "author": "Cormen et al.",
+          "price": 8500.00,
+          "stock": "Low Stock"
+        }
+      ]
+    },
+    {
+      "name": "Science & History",
+      "books": [
+        {
+          "id": 31,
+          "title": "Sapiens",
+          "author": "Yuval Noah Harari",
+          "price": 3600.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 32,
+          "title": "Homo Deus",
+          "author": "Yuval Noah Harari",
+          "price": 3600.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 33,
+          "title": "A Brief History of Time",
+          "author": "Stephen Hawking",
+          "price": 2400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 34,
+          "title": "The Selfish Gene",
+          "author": "Richard Dawkins",
+          "price": 2800.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 35,
+          "title": "Guns, Germs, and Steel",
+          "author": "Jared Diamond",
+          "price": 3200.00,
+          "stock": "Low Stock"
+        }
+      ]
+    },
+    {
+      "name": "Children's Books",
+      "books": [
+        {
+          "id": 36,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "author": "J.K. Rowling",
+          "price": 2100.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 37,
+          "title": "The Chronicles of Narnia",
+          "author": "C.S. Lewis",
+          "price": 2800.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 38,
+          "title": "Matilda",
+          "author": "Roald Dahl",
+          "price": 1600.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 39,
+          "title": "The Little Prince",
+          "author": "Antoine de Saint-Exupéry",
+          "price": 1400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 40,
+          "title": "Charlotte's Web",
+          "author": "E.B. White",
+          "price": 1500.00,
+          "stock": "In Stock"
+        }
+      ]
+    },
+    {
+      "name": "Poetry & Classics",
+      "books": [
+        {
+          "id": 41,
+          "title": "The Complete Works of William Shakespeare",
+          "author": "William Shakespeare",
+          "price": 3500.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 42,
+          "title": "The Collected Poems of Pablo Neruda",
+          "author": "Pablo Neruda",
+          "price": 2900.00,
+          "stock": "Low Stock"
+        },
+        {
+          "id": 43,
+          "title": "Crime and Punishment",
+          "author": "Fyodor Dostoevsky",
+          "price": 2400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 44,
+          "title": "The Count of Monte Cristo",
+          "author": "Alexandre Dumas",
+          "price": 2600.00,
+          "stock": "In Stock"
+        }
+      ]
+    },
+    {
+      "name": "Stationery",
+      "books": [
+        {
+          "id": 45,
+          "title": "A5 Doodle Notebook (Black)",
+          "author": "",
+          "price": 1200.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 46,
+          "title": "A4 Spiral Notebook (Blue)",
+          "author": "",
+          "price": 850.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 47,
+          "title": "Premium Fountain Pen Set",
+          "author": "",
+          "price": 3500.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 48,
+          "title": "Watercolor Paint Set (24 colors)",
+          "author": "",
+          "price": 2400.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 49,
+          "title": "Sketching Pencils Set (12 pieces)",
+          "author": "",
+          "price": 1800.00,
+          "stock": "In Stock"
+        },
+        {
+          "id": 50,
+          "title": "Bullet Journal Starter Kit",
+          "author": "",
+          "price": 2100.00,
+          "stock": "Low Stock"
+        }
+      ]
+    }
+  ],
+  "recent_orders": [
+    {
+      "order_id": "SL8001",
+      "customer_name": "Nimal Perera",
+      "status": "Delivered",
+      "date": "25 Nov"
+    },
+    {
+      "order_id": "SL8002",
+      "customer_name": "Sanduni Fernando",
+      "status": "Shipped",
+      "expected_delivery": "30 Nov"
+    },
+    {
+      "order_id": "SL8003",
+      "customer_name": "Kasun Silva",
+      "status": "Processing",
+      "expected_delivery": null
+    },
+    {
+      "order_id": "SL8004",
+      "customer_name": "Amaya Wickramasinghe",
+      "status": "Payment Pending",
+      "expected_delivery": null
+    }
+  ]
+}
